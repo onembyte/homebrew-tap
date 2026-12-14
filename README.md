@@ -72,5 +72,5 @@ go install github.com/onembyte/1mb-hq/cmd/hq@latest
 
 Or the release archives, with `SHA256SUMS`: <https://github.com/onembyte/1mb-hq/releases/latest>
 
-- Website: <https://onembyte.github.io/1mb-hq/>
+- Website: <https://1mb-hq.francomichetti.com/>
 - License: MIT
